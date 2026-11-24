@@ -2,8 +2,11 @@
 # Refer to the theme docs for more details about each of these parameters.
 # https://jpanther.github.io/congo/docs/configuration/#language-and-i18n
 
-languageCode = "de"
-languageName = "Deutsch"
+# languageCode = "de" # deprecated in Hugo v0.158.0
+locale = "de"
+# languageName = "Deutsch" # deprecated in Hugo v0.158.0
+label = "Deutsch"
+direction = 'ltr'
 title = "Alain Wolf"
 weight = 2
 copyright = "© 206 Alain Wolf - Alle Rechte vorbehalten"

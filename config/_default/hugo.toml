@@ -6,7 +6,8 @@
 #theme = "congo"
 
 baseURL = "https://alainwolf.ch/"
-languageCode = "en"
+# languageCode = "en" # deprecated in Hugo v0.158.0
+locale = 'en'
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
