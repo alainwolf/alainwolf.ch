@@ -19,6 +19,12 @@ cd alainwolf.ch
 hugo mod get -u
 ```
 
+We use trunk.io to keep our code and repositories clean and healthy:
+
+```bash
+trunk upgrade
+```
+
 ## Publish
 
 ```bash
