@@ -3,7 +3,7 @@ Hash: SHA512
 
 Contact: mailto:alain@alainwolf.ch
 Contact: https://signal.me/#eu/mEXHzaYIpE4Ilr4n6w7z7WhP0CoWGs4_ceiSrTNzCri7czEG1WZDpbwCS4s1DYgK
-Expires: 2027-04-21T04:42:41Z
+Expires: 2027-11-23T12:51:46Z
 # OpenPGP Key fingerprint:5143 E0D3 C00C 9DB4 55BD  FD76 7223 89E4 2736 2DC5
 Encryption: https://keys.openpgp.org/vks/v1/by-fingerprint/5143E0D3C00C9DB455BDFD76722389E427362DC5
 Encryption: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x5143e0d3c00c9db455bdfd76722389e427362dc5
@@ -13,19 +13,19 @@ Canonical: https://alainwolf.ch/.well-known/security.txt
 # Hiring: As of now, we don't have any open positions.
 -----BEGIN PGP SIGNATURE-----
 
-iQKTBAEBCgB9FiEE5CBiOeaUzGw7cH1pMLjhi7NmW0wFAmnnAEFfFIAAAAAALgAo
+iQKTBAEBCgB9FiEE5CBiOeaUzGw7cH1pMLjhi7NmW0wFAmsENuJfFIAAAAAALgAo
 aXNzdWVyLWZwckBub3RhdGlvbnMub3BlbnBncC5maWZ0aGhvcnNlbWFuLm5ldEU0
 MjA2MjM5RTY5NENDNkMzQjcwN0Q2OTMwQjhFMThCQjM2NjVCNEMACgkQMLjhi7Nm
-W0zcmA/+KEhwlRLoHmBWVwu+1Ah9/mrHgRK4RkRhgEoXpStYiscHcpbS1pcHt+Xs
-CaCVTWXxsIv+ivJObgHG2MrTapR/+nQzdrw8Tv4zZ3hLZOa9RAMmIUcmniCQMKtt
-TuXaEJLeiys5wMeIfS9izSfa+CX3pRdDkXpMPGmsG3QL4upQa9ZuXr8gY9sOVev3
-WpEgBXnKVCWvw4wi0kJBKypuJwquNgdpFl4GiijAyu8aQxiCfqUvXwhie7rVLXCn
-Qm+Uk7qPSG78qGEiNYvGO7ncn677PeygoTbgkwDa2quxFcUR/1O3hx9y3jhruXJ2
-QrGDhsoLVmpgW0EDJr6Oo6SpQYScbKGF7DqJkWQejYQ87O30IK0V+wSjsLYm9MAG
-Ov9U+HSkIK8rfQU3lNowLvA2qGB13A9RNm2mVaFEyiUN5gojWNcguisfE5L4266/
-VOthLdasCgS/Ev1qRqVb3P/kOUDI7+6BEHxAQk8v5vEX1suILUiozi7LdAnlTzp4
-9wRvAZAz6RHyp943sUr9CZmOALzLIMHeWmT6kfSBKII3B212M/RDUNRGcq9bLdh0
-PdYgDZkhpXfdZ4EUP/wlIaxp2J4mwobMDq6NHB56LrabAMGsOheb478ZGGCBVk6V
-lOmrmi4F6kjUiI/DQ7vJaGGs+ULVTl7VkPE3R3u6qnv+fNXII5w=
-=KrPY
+W0wS+w/7BWbkqABuza4Ucl0eGKC4IQp/INXNLh3Wh21tvQIU3b7k22Dp0r78tf4v
+PUP4a02i8wNS8gdhh2shXdcjBHD1oRd8usHvGOKXspV/fp2u09rsPJuJgINjK3LR
+FI9khLokbmay6+fEhjFIZh0Ka+sKMuVVL74dYBfoPAOx+0N0cgDLVaoIs97DlILe
+yqPN4UQNf/o1/HSCupOPSSi0qreLFsW5Er1vo/GlDm926dOpPF0occw/aAkCx5cB
+tyqrV52evjxy+WX8G0yT36tu/wQJuF8hA6oWkHiByMcLIsLRHC/zvOyCYa5Hnx7h
+0pohoWNeeJq6Dwpqb3MAVxNgvAxn8kWUvBNU/TkUP7HYKDm46NisqtlCylNSnttX
+sFUdmyzPKbZyStnMHMrD+movYxENj3HZlEUbzqT9CHnBPwW+ocgTbvRRS94ejnwA
+4RRT/ZmzS2m6njgKS9p5eRAc5TGoYSonM32+5eC1yD/3/bWKf78x7NKw4HwzuXUk
+S8b53KqiiKRbjhV5tqz8hN5yf2Z8puw6jcBk19K5ZVVrOzGqw70xZDPXj+pfqyMZ
+Q5RQsLbI3gcQk5wKPF5psWoHzTqSeJy7QqhT8jL5QBIskGzCizbX09hdxiHTFXSw
+JsnoDXygw2BiAQYOQzqsC7GxeRXHsmPrYNQjEERY8ADIy9bdDQQ=
+=sX74
 -----END PGP SIGNATURE-----
