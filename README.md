@@ -25,6 +25,17 @@ We use trunk.io to keep our code and repositories clean and healthy:
 trunk upgrade
 ```
 
+## Local preview with Zed
+
+Run `./dev` from the repository root to open Zed and serve the site at
+<http://localhost:1313>. Use `./dev --buildDrafts` to include drafts.
+Stop the server with Ctrl+C in the launching terminal.
+
+If Zed is already open, search for `Hugo:` in the task picker to serve or
+build the site. Install the **LTeX+** extension (`ltex`) in Zed for Markdown
+spelling and grammar checks with automatic language detection (US English
+and Swiss German).
+
 ## Publish
 
 ```bash

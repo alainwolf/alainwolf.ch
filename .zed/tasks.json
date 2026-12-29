@@ -1,0 +1,25 @@
+[
+  {
+    "label": "Hugo: Serve",
+    "command": "hugo server --port 1313",
+    "reveal": "no_focus"
+  },
+  {
+    "label": "Hugo: Serve with drafts",
+    "command": "hugo server --buildDrafts --port 1313",
+    "reveal": "no_focus"
+  },
+  {
+    "label": "Hugo: Build",
+    "command": "hugo"
+  },
+  {
+    "label": "Hugo: Production build",
+    "command": "hugo --minify --gc build"
+  },
+  {
+    "label": "Hugo: Deploy to production",
+    "command": "./deploy",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

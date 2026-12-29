@@ -1,0 +1,12 @@
+{
+  "lsp": {
+    "ltex": {
+      "settings": {
+        "ltex": {
+          "language": "auto",
+          "preferredVariants": ["en-US", "de-CH"]
+        }
+      }
+    }
+  }
+}
