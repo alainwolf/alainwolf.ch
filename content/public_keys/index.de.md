@@ -1,7 +1,7 @@
 ---
 title: "Öffentliche Schlüssel"
 date: 2023-12-03
-lastmod: 2025-12-19
+lastmod: 2026-12-29
 showPagination: false
 showReadingTime: false
 showDate: false
@@ -93,16 +93,16 @@ Aussteller:
 Ausgestelltes Zertifikat
   Version: 3
   Seriennummer:
-    <strong>3E7A EF83 BB80 1CD1 8239
-    7858 C839 11C8 392C 6769</strong>
-Ungültig vor: <strong>25.12.2024</strong>
-Ungültig nach: <strong>25.12.2026</strong>
+    <strong>427F 9DC3 7355 073B 7D46
+    4116 1109 D9D9 A64C 94C4</strong>
+Ungültig vor: <strong>29.12.2026</strong>
+Ungültig nach: <strong>28.12.2028</strong>
 </pre>
 
 Alternativ kannst Du das Zertifikat hier im PEM Text-Format herunterladen und in
 Deine Mail-App oder Betriebssystem importieren:
 
-{{< button href="/public_keys/c83911c8392c6769-chain.pem">}}
+{{< button href="/public_keys/x509/alain-wolf-chain.pem">}}
 Zertifikat herunterladen
 {{< /button >}}
 
@@ -119,7 +119,7 @@ Um meinen Authentifizierungsunterschlüssel als OpenSSH-Schlüssel aus Deinem
 Schlüsselbund zu exportieren:
 
 ```bash
-$ gpg --export-ssh-key alain@alainwolf.ch
+gpg --export-ssh-key alain@alainwolf.ch
 ```
 
 ### Von GitHub oder Launchpad
@@ -141,7 +141,7 @@ $ ssh-import-id gh:alainwolf
 
 Du kannst meinen öffentlichen SSH-Schlüssel auch hier herunterladen:
 
-{{< button href="/public_keys/id_rsa.pub">}}
+{{< button href="/public_keys/ssh/id_rsa.pub">}}
 SSH Schlüsel herunterladen
 {{< /button >}}
 
@@ -152,7 +152,7 @@ folgende öffentliche Wireguard Schlüssel verwendet werden:
 
 ```text
 [Peer]
-PublicKey = VM37YPASrxm1x2BuAAx5ep+IiIKdlil2Y3q9jX8tQBM=
+PublicKey = OLG5LKQqhWpW8xwsWY5u8lK5B+MFVIlfH1JggbHwCRw=
 AllowedIPs = 0.0.0.0/0, ::/0
 PersistentKeepalive = 25
 ```
